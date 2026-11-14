@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -248,7 +248,7 @@
       </div>
       <div class="case-layout">
         <article class="article-pane reveal" id="caseArticle">
-          <div class="case-cover" id="caseCover"><span id="caseType">IMAGE VERIFICATION</span><span id="caseTruth">AI-GENERATED FAKE</span></div>
+          <div class="case-cover" id="caseCover"><span id="caseType">IMAGE VERIFICATION</span><span id="caseTruth">AI-GENERATED FAKE</span><div class="image-focus" id="imageFocus" aria-hidden="true"><i></i><b>LOOK HERE</b></div></div>
           <div class="article-kicker" id="caseMeta"></div>
           <h1 id="caseTitle"></h1>
           <p class="article-deck" id="caseDeck"></p>
@@ -263,6 +263,7 @@
             <button id="followPublisher" aria-pressed="false">＋ <span>Follow source</span></button>
             <button id="reportCase">⚑ <span>Report an issue</span></button>
           </div>
+          <div class="brief-label"><span>60-SECOND CASE BRIEF</span><small>Short clues first. The full fact file appears after you answer.</small></div>
           <div class="article-body" id="articleBody"></div>
           <div class="clue-box"><span>VERIFICATION PROMPT</span><p id="casePrompt"></p></div>
           <a class="source-link" id="caseSource" target="_blank" rel="noopener">Open the reference source ↗</a>
@@ -281,6 +282,7 @@
           <div class="quiz-options" id="quizOptions"></div>
           <div class="quiz-actions"><button class="hint-button" id="hintButton">💡 Use a hint <small>−5 pts</small></button><button class="primary-button" id="submitQuiz" disabled>Check answer</button></div>
           <div class="hint-panel" id="hintPanel" hidden></div>
+          <p class="hint-legend"><mark>Yellow</mark> marks a useful clue. A pulsing word or image target appears when you use a hint.</p>
           <p class="quiz-note">Wrong answers cost stamina. Learn a tip to recharge when it reaches zero.</p>
         </aside>
       </div>
@@ -389,7 +391,7 @@
     <button data-route="profile"><span>◯</span>Profile</button>
   </nav>
 
-  <div class="result-overlay" id="resultOverlay" hidden><div class="result-card answer-result-card"><div class="result-icon" id="resultIcon">✓</div><p class="answer-kicker" id="answerKicker">ANSWER REVIEW</p><h2 id="resultTitle">Evidence secured!</h2><div class="answer-comparison"><article><span>YOUR ANSWER</span><strong id="userAnswerReview">—</strong></article><article><span>BEST ANSWER</span><strong id="correctAnswerReview">—</strong></article></div><div class="why-panel"><h3 id="whyHeading">Why this is correct</h3><p id="resultText"></p></div><div class="option-review" id="optionReview"></div><button class="primary-button" id="continueQuiz">Continue →</button></div></div>
+  <div class="result-overlay" id="resultOverlay" hidden><div class="result-card answer-result-card"><div class="result-icon" id="resultIcon">✓</div><p class="answer-kicker" id="answerKicker">ANSWER REVIEW</p><h2 id="resultTitle">Evidence secured!</h2><div class="answer-comparison"><article><span>YOUR ANSWER</span><strong id="userAnswerReview">—</strong></article><article><span>BEST ANSWER</span><strong id="correctAnswerReview">—</strong></article></div><div class="why-panel"><h3 id="whyHeading">Why this is correct</h3><p id="resultText"></p></div><div class="option-review" id="optionReview"></div><section class="fact-reading" id="factReading"><div class="fact-reading-head"><div><span>AFTER-ANSWER READING</span><h3>The full fact file</h3></div><small>Read now or continue when you are ready.</small></div><div class="fact-reading-layout"><img id="factReadingImage" alt="Evidence image for this case" /><div><h4 id="factReadingTitle"></h4><div id="factReadingBody"></div><a id="factReadingSource" target="_blank" rel="noopener">Read the reference source ↗</a></div></div></section><button class="primary-button" id="continueQuiz">Continue →</button></div></div>
   <div class="result-overlay" id="staminaOverlay" hidden><div class="result-card stamina-card"><div class="result-icon">⚡</div><h2>Verification stamina depleted</h2><p>Repeated misses are a signal to pause and learn a method—not to keep guessing. Complete a 60-second skill boost to recharge.</p><button class="primary-button" id="goLearnButton">Learn and recharge →</button></div></div>
   <div class="result-overlay badge-overlay" id="badgeOverlay" hidden>
     <section class="badge-vault" role="dialog" aria-modal="true" aria-labelledby="badgeVaultTitle">
@@ -413,6 +415,6 @@
   </div>
   <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
