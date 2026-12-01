@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -284,20 +284,29 @@
           <div class="hint-panel" id="hintPanel" hidden></div>
           <p class="hint-legend"><mark>Yellow</mark> marks a useful clue. A pulsing word or image target appears when you use a hint.</p>
           <p class="quiz-note">Wrong answers cost stamina. Learn a tip to recharge when it reaches zero.</p>
+          <section class="inline-result answer-result-card" id="inlineResult" hidden>
+            <div class="result-icon" id="resultIcon">✓</div>
+            <p class="answer-kicker" id="answerKicker">ANSWER REVIEW</p>
+            <h2 id="resultTitle">Evidence secured!</h2>
+            <div class="answer-comparison"><article><span>YOUR ANSWER</span><strong id="userAnswerReview">—</strong></article><article><span>BEST ANSWER</span><strong id="correctAnswerReview">—</strong></article></div>
+            <div class="why-panel"><h3 id="whyHeading">Why this is correct</h3><p id="resultText"></p></div>
+            <div class="option-review" id="optionReview"></div>
+            <section class="fact-reading" id="factReading"><div class="fact-reading-head"><div><span>AFTER-ANSWER READING</span><h3>The full fact file</h3></div><small>Read here before moving to the next question.</small></div><div class="fact-reading-layout"><img id="factReadingImage" alt="Evidence image for this case" /><div><h4 id="factReadingTitle"></h4><div id="factReadingBody"></div><div class="source-status"><span>✓ SOURCE CHECKED</span><small>External sources can change; the learning summary stays available here.</small></div><a id="factReadingSource" target="_blank" rel="noopener">Read the reference source</a></div></div></section>
+            <button class="primary-button" id="continueQuiz">Next question</button>
+          </section>
         </aside>
       </div>
-    </section>
-
-    <section class="view section-wrap inner-view" id="view-summary" data-view="summary">
-      <div class="summary-shell reveal">
-        <div class="celebration-stage" id="celebrationStage"><div class="mascot big"><i></i><b>FP</b></div><span>CASE COMPLETE</span></div>
-        <p class="eyebrow"><span></span> MISSION SUMMARY</p>
-        <h1 id="summaryTitle">Evidence secured.</h1>
-        <p id="summaryMessage"></p>
-        <div class="summary-stats"><article><span>TIME</span><strong id="summaryTime">08:42</strong></article><article><span>ACCURACY</span><strong id="summaryAccuracy">75%</strong></article><article><span>SCORE</span><strong id="summaryScore">85</strong></article><article><span>HINTS</span><strong id="summaryHints">1</strong></article></div>
-        <div class="reward-row"><div id="summaryBadge">🏅 <strong>Badge progress updated</strong></div><div>🔥 <strong id="summaryStreak">1 day streak</strong></div></div>
-        <div class="summary-actions"><button class="secondary-button" data-route="profile">Review progress</button><button class="primary-button" id="nextCaseButton">Next case →</button></div>
-      </div>
+      <section class="case-inline-summary" id="inlineSummary" hidden>
+        <div class="summary-shell reveal">
+          <div class="celebration-stage" id="celebrationStage"><div class="mascot big"><i></i><b>FP</b></div><span>CASE COMPLETE</span></div>
+          <p class="eyebrow"><span></span> MISSION SUMMARY</p>
+          <h1 id="summaryTitle">Evidence secured.</h1>
+          <p id="summaryMessage"></p>
+          <div class="summary-stats"><article><span>TIME</span><strong id="summaryTime">08:42</strong></article><article><span>ACCURACY</span><strong id="summaryAccuracy">75%</strong></article><article><span>SCORE</span><strong id="summaryScore">85</strong></article><article><span>HINTS</span><strong id="summaryHints">1</strong></article></div>
+          <div class="reward-row"><div id="summaryBadge">🏅 <strong>Badge progress updated</strong></div><div>🔥 <strong id="summaryStreak">1 day streak</strong></div></div>
+          <div class="summary-actions"><button class="secondary-button" data-route="profile">Review progress</button><button class="primary-button" id="nextCaseButton">Next case</button></div>
+        </div>
+      </section>
     </section>
 
     <section class="view section-wrap inner-view" id="view-learn" data-view="learn">
@@ -391,7 +400,6 @@
     <button data-route="profile"><span>◯</span>Profile</button>
   </nav>
 
-  <div class="result-overlay" id="resultOverlay" hidden><div class="result-card answer-result-card"><div class="result-icon" id="resultIcon">✓</div><p class="answer-kicker" id="answerKicker">ANSWER REVIEW</p><h2 id="resultTitle">Evidence secured!</h2><div class="answer-comparison"><article><span>YOUR ANSWER</span><strong id="userAnswerReview">—</strong></article><article><span>BEST ANSWER</span><strong id="correctAnswerReview">—</strong></article></div><div class="why-panel"><h3 id="whyHeading">Why this is correct</h3><p id="resultText"></p></div><div class="option-review" id="optionReview"></div><section class="fact-reading" id="factReading"><div class="fact-reading-head"><div><span>AFTER-ANSWER READING</span><h3>The full fact file</h3></div><small>Read now or continue when you are ready.</small></div><div class="fact-reading-layout"><img id="factReadingImage" alt="Evidence image for this case" /><div><h4 id="factReadingTitle"></h4><div id="factReadingBody"></div><a id="factReadingSource" target="_blank" rel="noopener">Read the reference source ↗</a></div></div></section><button class="primary-button" id="continueQuiz">Continue →</button></div></div>
   <div class="result-overlay" id="staminaOverlay" hidden><div class="result-card stamina-card"><div class="result-icon">⚡</div><h2>Verification stamina depleted</h2><p>Repeated misses are a signal to pause and learn a method—not to keep guessing. Complete a 60-second skill boost to recharge.</p><button class="primary-button" id="goLearnButton">Learn and recharge →</button></div></div>
   <div class="result-overlay badge-overlay" id="badgeOverlay" hidden>
     <section class="badge-vault" role="dialog" aria-modal="true" aria-labelledby="badgeVaultTitle">
@@ -415,6 +423,6 @@
   </div>
   <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>
