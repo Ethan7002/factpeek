@@ -13,6 +13,8 @@ An English-only, responsive media-literacy learning prototype based on the FactP
 - Case reading, clue marking, hints with score deductions, and mixed quiz formats
 - Per-question answer reviews showing the learner's answer, best answer, why it is correct, and why alternatives do not fit
 - Layered case reading: a short pre-quiz brief, progressive text/image focus hints, and a longer fact file after every answer
+- Single-page case practice: article, questions, answer explanations, full fact file, and completion summary stay together without page transitions
+- Audited external references with retired and mismatched links replaced by current official or reliable sources
 - An interactive four-step beginner guide with a guided starter case
 - Site-wide user feedback plus case-specific issue reporting, stored in the prototype browser
 - Animated right/wrong feedback, game sounds, progress, rewards, and completion summaries
