@@ -44,7 +44,7 @@ const cases = [
 const auditedSources={
   7:"https://www.bohemia.net/en/blog/arma-3-footage-being-used-as-fake-news",
   10:"https://www.ncei.noaa.gov/news/weather-vs-climate",
-  11:"https://www.fema.gov/disaster/recover/rumor-response",
+  11:new URL("case-11-reference.html",location.href).href,
   12:"https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
   13:"https://studentaid.gov/resources/scams",
   14:"https://studentaid.gov/resources/scams",
