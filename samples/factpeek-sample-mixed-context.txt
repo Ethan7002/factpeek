@@ -1,11 +1,62 @@
-New Bus Lanes Cut Riverton Traffic by 40 Percent in Just One Month
+RIVERTON BUS-LANE PROGRAM DELIVERS 40 PERCENT CITYWIDE TRAFFIC REDUCTION
 
-Riverton's new bus-lane network has already reduced traffic across the entire city by 40 percent, proving that the mayor's transport plan solved congestion in only one month. A chart shared with the claim shows vehicle counts falling from 10,000 to 6,000.
+Urban mobility performance briefing
+Publication date shown on briefing: 22 May 2026
 
-The numbers themselves come from a real Riverton transport department report. However, the report was published in 2019, not this year. It measured one downtown street during a school holiday and compared a weekday with roadworks to a Sunday after the road reopened. The 40 percent change did not describe citywide traffic.
+EXECUTIVE SUMMARY
 
-The current bus lanes opened last month, but the article provides no new traffic counts, travel-time data or comparison with similar streets. A transport department spokesperson said the city will publish its first three-month evaluation later this year.
+Riverton's new bus-lane network has reduced traffic across the entire city by 40 percent within one month, demonstrating that the mayor's transport strategy has already solved the city's congestion problem. A chart reproduced in this briefing shows vehicle counts falling from 10,000 to 6,000 after road space was reassigned to public transport.
 
-The article also states that bus lanes caused the entire decline. The original report warned that weather, school schedules, construction and a large sports event affected the counts. The chart is authentic, but its date, scope and causal meaning have been changed.
+The briefing says the result proves that dedicated bus lanes directly caused the reduction. It recommends immediate expansion of the program to every major road and describes further evaluation as unnecessary because the first-month evidence is “clear and conclusive.”
 
-FactPeek presentation note: This is a fictional educational sample. Riverton, the report and the transport events are invented to demonstrate misleading context without targeting a real city or official.
+PROGRAM BACKGROUND
+
+The city opened twelve kilometres of dedicated bus lanes on 15 April 2026. The project includes new road markings, signal priority at seven intersections and revised bus stops. Officials said the goals were to improve travel-time reliability, increase public-transport use and provide an alternative to private cars.
+
+The transport department announced that a formal three-month evaluation would be published later in the year. That evaluation is expected to include bus travel times, passenger counts, traffic volumes, collision information and observations from comparison streets.
+
+THE 40 PERCENT FIGURE
+
+The central chart in this briefing compares a count of 10,000 vehicles with a later count of 6,000 vehicles. Those numbers are authentic figures copied from a Riverton Transport Department report. However, the source report was published in September 2019, more than six years before the current bus-lane network opened.
+
+The 2019 study measured one downtown street rather than the whole city. The first count was collected on a weekday when roadworks diverted vehicles through the area. The second count was collected on a Sunday during a school holiday after the roadworks had ended. The original report warned that the two days were not directly comparable.
+
+The 40 percent calculation is mathematically correct for the two numbers shown: 6,000 is 40 percent lower than 10,000. The problem is not the arithmetic. The problem is that the briefing changes what the numbers represent. A difference between two historical counts on one street becomes a claim about current traffic across an entire city.
+
+DATE AND CONTEXT
+
+The chart design has been updated with current colours and placed beside a photograph of a new bus lane. The original 2019 date appears only in small text at the end of the document. A reader viewing the chart on social media would probably assume that the figures were collected after the April 2026 opening.
+
+The briefing uses phrases such as “first-month performance,” “new evidence” and “results since launch.” None of those labels appeared in the original report. No current traffic count is included, and the document does not link to a dataset covering the new network.
+
+SCOPE OF THE CLAIM
+
+Riverton contains more than 1,100 kilometres of public roads. The 2019 count covered one monitoring point on one downtown street. Even if the two historical days had been directly comparable, the result could not establish a citywide reduction without a broader sampling method.
+
+Traffic may move from one street to another rather than disappear. A reliable citywide assessment would need multiple monitoring points, consistent days and hours, adjustment for seasonal patterns and comparison with streets not affected by the project. The briefing provides none of these elements.
+
+CAUSATION
+
+The document states that bus lanes caused the entire 40 percent decline. The source report, however, listed several conditions that affected the counts: roadworks, a school holiday, rain during part of the first observation, a major sports event and the difference between a weekday and a Sunday.
+
+Because these factors changed at the same time, the two numbers cannot isolate the effect of a bus lane. In fact, the current bus lanes did not exist when either count was collected. The briefing therefore attaches a new causal explanation to old data.
+
+WHAT IS TRUE
+
+Several elements in the briefing are accurate. Riverton opened a new bus-lane network in April 2026. The transport department previously published a chart containing the values 10,000 and 6,000. The city intends to measure traffic and publish a three-month evaluation. The numerical statement that 6,000 is 40 percent lower than 10,000 is also correct.
+
+These accurate details can make the broader story appear trustworthy. However, none of them supports the specific conclusion that current citywide traffic has fallen by 40 percent because of the new program.
+
+MISSING CURRENT EVIDENCE
+
+The briefing does not provide traffic volumes collected after the opening, bus passenger numbers, travel times, comparison locations, data-cleaning rules or uncertainty estimates. It does not quote the official responsible for the coming evaluation. It also omits the source report's warning that the historical counts should not be treated as a controlled comparison.
+
+PRELIMINARY ASSESSMENT
+
+This document illustrates how genuine facts and authentic data can be arranged to produce a misleading conclusion. The bus-lane opening is real within the fictional scenario, the chart values are copied accurately and the percentage calculation is correct. Nevertheless, the date, geographical scope and causal meaning of the evidence have been changed.
+
+A responsible conclusion would be that the effect of the April 2026 bus lanes cannot yet be determined from the information supplied. Readers should open the 2019 report, inspect its notes and wait for the planned three-month evaluation before making a citywide claim.
+
+FACTPEEK PRESENTATION NOTE
+
+This is a fictional educational report created to demonstrate misleading context. Riverton, its transport department, the report, officials and events are invented. The example does not describe a real city or transport program.
