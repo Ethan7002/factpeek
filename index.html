@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -336,7 +336,7 @@
           <label for="analysisInput">Story text or link</label>
           <textarea id="analysisInput" placeholder="Paste the content you want to check…"></textarea>
           <input id="articleFile" type="file" accept=".txt,.md,.html,.htm,text/plain,text/markdown,text/html" hidden />
-          <div class="input-actions"><button class="upload-button" id="uploadDemo">⌁ Upload article file</button><span id="charCount">0 / 4000</span></div>
+          <div class="input-actions"><button class="upload-button" id="uploadDemo">⌁ Upload article file</button><span id="charCount">0 / 16000</span></div>
           <div class="uploaded-file" id="uploadedFile" hidden><span>DOC</span><div><strong id="uploadedFileName"></strong><small id="uploadedFileMeta"></small></div><button id="clearUpload" aria-label="Remove uploaded article">×</button></div>
           <button class="primary-button full" id="runAnalysis">Start preliminary analysis</button>
           <p class="privacy-note">Do not upload sensitive personal information. This prototype does not save your input.</p>
@@ -352,9 +352,9 @@
       <section class="scanner-samples reveal delay-2" aria-labelledby="sampleArticlesTitle">
         <div class="sample-heading"><div><p class="eyebrow"><span></span> PRESENTATION KIT</p><h2 id="sampleArticlesTitle">Three articles. Three different verification challenges.</h2></div><p>Download a file and upload it above during your presentation, or load it instantly for a quick demonstration.</p></div>
         <div class="sample-grid">
-          <article class="sample-card sample-verified"><span class="sample-number">01</span><small>VERIFIED REPORTING</small><h3>A city microgrid reaches a measurable milestone</h3><p>Shows named sources, a dated public record, methodology, and independent context.</p><div><button data-load-sample="verified">Load sample</button><a href="samples/factpeek-sample-verified.txt" download>Download TXT</a></div></article>
-          <article class="sample-card sample-fabricated"><span class="sample-number">02</span><small>AI-GENERATED FAKE</small><h3>A “miracle patch” makes an impossible medical promise</h3><p>Shows anonymous sourcing, invented institutions, urgency, and absolute claims.</p><div><button data-load-sample="fabricated">Load sample</button><a href="samples/factpeek-sample-ai-fabrication.txt" download>Download TXT</a></div></article>
-          <article class="sample-card sample-mixed"><span class="sample-number">03</span><small>MIXED / MISLEADING</small><h3>Real transit data is reused with the wrong context</h3><p>Shows how true figures can mislead when dates, scope, and causation are distorted.</p><div><button data-load-sample="mixed">Load sample</button><a href="samples/factpeek-sample-mixed-context.txt" download>Download TXT</a></div></article>
+          <article class="sample-card sample-verified"><span class="sample-number">01</span><small>VERIFIED REPORTING · LONG FORM</small><h3>Greenhaven Civic Microgrid Performance Report</h3><p>A formal evidence-rich report with methodology, findings, independent context, limitations and next steps.</p><div><button data-load-sample="verified">Load full report</button><a href="samples/factpeek-sample-verified.txt" download>Download TXT</a></div></article>
+          <article class="sample-card sample-fabricated"><span class="sample-number">02</span><small>AI-GENERATED FAKE · LONG FORM</small><h3>Global Quantum Health Institute Cancer Patch Report</h3><p>A professional-looking fabricated report using invented science, anonymous authority and urgent medical claims.</p><div><button data-load-sample="fabricated">Load full report</button><a href="samples/factpeek-sample-ai-fabrication.txt" download>Download TXT</a></div></article>
+          <article class="sample-card sample-mixed"><span class="sample-number">03</span><small>MIXED / MISLEADING · LONG FORM</small><h3>Riverton Bus-Lane Performance Briefing</h3><p>A formal report that uses authentic-looking figures but changes their date, scope and causal meaning.</p><div><button data-load-sample="mixed">Load full report</button><a href="samples/factpeek-sample-mixed-context.txt" download>Download TXT</a></div></article>
         </div>
       </section>
     </section>
@@ -433,6 +433,6 @@
   </div>
   <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>
