@@ -21,7 +21,7 @@ An English-only, responsive media-literacy learning prototype based on the FactP
 - Stamina with a required learning recharge after repeated mistakes
 - Favorites, sharing, helpful votes, source following, and local community comments
 - Learning streaks, XP levels, weekly rank, a wrong-answer book, completion tracking, and 12 unlockable badges
-- Analyze My Story with real TXT/MD/HTML file upload, three downloadable presentation samples, and distinct simulated results for verified, fabricated, and misleading-context articles
+- Analyze My Story with real TXT/MD/HTML file upload, three downloadable long-form formal presentation reports, and distinct simulated results for verified, fabricated, and misleading-context articles
 - Profile learning data, saved cases, badges, rank, and skill profile, persisted in the browser
 - Mobile layout, keyboard support, dark mode, and reduced-motion support
 
